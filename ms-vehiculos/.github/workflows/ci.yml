@@ -20,7 +20,7 @@ jobs:
 
       # Paso 2: Configurar JDK 21 (con cache de dependencias Maven)
       - name: Set up JDK 21
-        uses: actions/setup-java@v4
+        uses: actions/setup-java@v5
         with:
           distribution: 'temurin'
           java-version: '21'
@@ -53,7 +53,7 @@ jobs:
 
       # Paso 2: Configurar JDK 21
       - name: Set up JDK 21
-        uses: actions/setup-java@v4
+        uses: actions/setup-java@v5
         with:
           distribution: 'temurin'
           java-version: '21'
